@@ -6,7 +6,7 @@
 а скрипты получают одобренные значения через Python-клиент. Для этого не требуется облачное хранилище или
 отдельный сервер: посредник работает на твоём Windows-ПК.
 
-**Windows 10/11 x64 · Python 3.11+ · TPM 2.0 · KDBX 4 / Argon2id · MIT**
+**Windows 10/11 x64 · Python 3.11+ · TPM 2.0 · KDBX 4 / Argon2id · GPL-3.0**
 
 [Зачем это нужно](#зачем-это-нужно) · [Что уже готово](#что-уже-готово-вместо-разработки-с-нуля) ·
 [Попробовать](#быстрый-старт-без-настоящих-секретов) · [Подключить проект](#как-подключить-свой-проект) ·
@@ -56,8 +56,9 @@
 | Демо, 10 снимков окон, документация и тесты | Можно сначала проверить рабочий процесс на синтетических данных и изучить реализацию |
 
 Репозиторий можно использовать **как готовый локальный инструмент**, **как основу интеграции своих проектов**
-или **как изучаемый пример архитектуры**. MIT разрешает использовать и изменять код, в том числе коммерчески,
-с сохранением уведомления о лицензии. Интеграцию со своими API всё равно потребуется написать;
+или **как изучаемый пример архитектуры**. GPL-3.0 разрешает использовать и изменять код, в том числе коммерчески;
+распространяемые производные работы остаются под GPL-3.0, а их исходники должны быть доступны получателям.
+Интеграцию со своими API всё равно потребуется написать;
 ответственность за безопасность своего окружения остаётся у тебя.
 
 ### Чем отличается от других подходов
@@ -322,7 +323,8 @@ No cloud vault account or dedicated server is required. Telegram is optional; lo
 The repository already combines KDBX/Argon2id storage, named-pipe IPC, per-project grants, owner dialogs,
 TOTP and optional Telegram confirmations, audit metadata, cleanup, password recovery, encrypted export,
 service supervision, sample configuration, demo scripts and tests. You can use it locally, integrate it into
-existing scripts, or study and adapt the architecture under the MIT license.
+existing scripts, or study and adapt the architecture under the GPL-3.0 license. Note that GPL-3.0 requires
+distributed derivative works to be released under the same license with sources available to recipients.
 
 It is not a generic encryption snippet, but you still need to integrate your own service clients and
 review the code and threat model for your environment. KeePassXC is an optional compatible KDBX editor,
@@ -377,5 +379,7 @@ a separate access code. Tests are not a substitute for an independent security a
 
 ## Лицензия
 
-[MIT](LICENSE). Код предоставляется без гарантий. Используй стойкие пароли, проверяй резервные копии
-и начинай с демо, прежде чем доверять приложению реальные секреты.
+[GNU General Public License v3.0](LICENSE) (GPL-3.0-only). Код предоставляется без гарантий, как и предусматривает
+лицензия. Можно использовать, изменять и распространять проект на условиях GPL-3.0; распространяемые производные
+работы должны оставаться под той же лицензией, а получатели — иметь доступ к их исходному коду.
+Используй стойкие пароли, проверяй резервные копии и начинай с демо, прежде чем доверять приложению реальные секреты.
